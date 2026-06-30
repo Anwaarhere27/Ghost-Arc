@@ -475,7 +475,7 @@ The long-term goal is to make Ghost Arc the fastest way to go from an idea to a 
 
 # Author
 
-Built with ❤️ using:
+Built with using:
 
 - Next.js
 - React Flow
