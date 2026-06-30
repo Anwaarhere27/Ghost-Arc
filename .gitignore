@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# next
+.next
+
+# turbo
+.turbo
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+
+# vscode
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
